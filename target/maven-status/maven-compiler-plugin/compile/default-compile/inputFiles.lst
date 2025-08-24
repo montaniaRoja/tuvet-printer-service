@@ -1,0 +1,15 @@
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\connection\DataBaseConnection.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\connection\SqliteConnection.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\Invoice\PrintInvoice.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\CodigoQr.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\CuerpoDocumento.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\Emisor.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\Identificacion.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\InvoiceData.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\Receptor.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\Resumen.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\models\SelloHacienda.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\services\PrintInvoiceService.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\views\CompileReport.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\views\MainWindow.java
+C:\Users\Adolfo\eclipse-workspace\servicio-impresion\src\main\java\views\Recv.java
