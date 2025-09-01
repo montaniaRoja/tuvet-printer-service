@@ -6,6 +6,9 @@ import com.rabbitmq.client.Channel;
 import com.rabbitmq.client.Connection;
 import com.rabbitmq.client.ConnectionFactory;
 import com.rabbitmq.client.DeliverCallback;
+import com.fasterxml.jackson.databind.JsonNode;
+import com.fasterxml.jackson.databind.ObjectMapper;
+
 
 import Invoice.PrintInvoice;
 import connection.SqliteConnection;
@@ -48,10 +51,25 @@ public class Recv {
             // Callback para recibir mensajes
             DeliverCallback deliverCallback = (consumerTag, delivery) -> {
                 String message = new String(delivery.getBody(), StandardCharsets.UTF_8);
-                //System.out.println(message);
+                System.out.println("Mensaje recibido: " + message);
 
                 try {
-                    PrintInvoice.printInvoice(message);
+                    // Crear ObjectMapper
+                    ObjectMapper mapper = new ObjectMapper();
+
+                    // Parsear el JSON
+                    JsonNode root = mapper.readTree(message);
+
+                    // Extraer el printerId
+                    String printerId = root.get("printerId").asText();
+
+                    // Comparar con el uuid de la máquina
+                    if (printerId.equals(uuid)) {
+                        System.out.println("✅ PrinterId coincide, imprimiendo...");
+                        PrintInvoice.printInvoice(message); // se manda exactamente lo mismo que antes
+                    } else {
+                        System.out.println("❌ PrinterId NO coincide, mensaje ignorado.");
+                    }
                 } catch (Exception e) {
                     e.printStackTrace();
                 }
